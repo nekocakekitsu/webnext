@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html>
+
+    <head>
+        <title>My Website Title</title>
+        <link rel="stylesheet" href="style.css">
+        <style>
+            body {
+                background: linear-gradient(to right, rgba(0, 0, 0, 0) var(--fade-start), var(--fade-color) var(--fade-end)), url('bg.png') no-repeat fixed;
+                background-size: cover;
+                image-rendering: pixelated;
+                margin: 0;
+                padding: 0;
+            }
+
+            /* load fonts */
+            @font-face {
+                font-family: 'minglui';
+                src: url('minglui.ttf') format('truetype');
+                font-display: swap;
+            }
+
+            @font-face {
+                font-family: 'bitef';
+                src: url('bitef.ttf') format('truetype');
+                font-display: swap;
+            }
+
+            @font-face {
+                font-family: 'pixelcoral';
+                src: url('coral.ttf') format('truetype');
+                font-display: swap;
+            }
+
+            /* gradient overlay */
+            .gradient-overlay {
+                position: absolute;
+                top: 100vh;
+                left: 0;
+                width: 100%;
+                height: 1000vh;
+                background: linear-gradient(0deg, #160032b1 97%, rgba(13, 38, 18, 0));
+                z-index: 1;
+                pointer-events: none;
+            }
+
+            /* main cont */
+            .card-overlay {
+                position: relative;
+                /* keeps it in normal flow */
+                z-index: 2;
+                /* above gradient */
+                background: rgba(0, 0, 0, 0.7);
+                border-radius: 0;
+                padding: 2rem;
+                max-width: 600px;
+                margin: 15rem auto;
+                color: white;
+                font-family: minglui;
+                box-shadow: 0 8px 30px rgba(0, 0, 0, 0.5);
+            }
+        </style>
+    </head>
+
+    <body>
+
+        <div style="position: relative; z-index: 0;">
+            <h1 style="
+                                                position: absolute;
+                                                top: 200px;
+                                                left: 20px;
+                                                margin: 0;
+                                                font-size: 10vh;
+                                                font-family: pixelcoral;
+                                                filter: contrast(50%);
+                                            ">
+                nikos beisolhof
+            </h1>
+            <h1 style="
+                                                position: absolute;
+                                                top: 290px;
+                                                left: 20px;
+                                                margin: 0;
+                                                font-size: 4vh;
+                                                font-family: bitef;
+                                                filter: contrast(50%);
+                                            ">
+                nekocakekitsu//bshof
+            </h1>
+        </div>
+
+        <div style="
+                                      align-items:center;
+                                      justify-content:right;
+                                      display: flex;
+                                      pointer-events: none;
+                                      position: relative;
+                                      z-index: 1;">
+            <img src="niko.png" alt="" style="
+                              margin-top: 130vh;
+                              right: -10vh;
+                              width: 70vh;
+                              filter: drop-shadow(15px 8px 0px rgb(0, 0, 0));
+                              image-rendering: pixelated;
+                              position:absolute">
+        </div>
+
+        <!-- gradient overlay, sits behind card -->
+        <div class="gradient-overlay"></div>
+
+        <!-- content area -->
+        <div style="margin-top: 115vh; position: relative; z-index: 2; text-align: center;">
+            <h1 style="padding-top: 20vh; font-family: minglui; color: rgb(46, 91, 78); filter: blur(2px);">
+                welcome to the beisolhof
+            </h1>
+
+            <!-- card overlay -->
+            <div class="card-overlay">
+                <h2>About Me</h2>
+                <p style="text-align: left;">
+                    hiya! I'm nekocake kitsu
+                </p>
+                <img src="nekocktsu.webp" alt="" height="115vh" style="image-rendering: pixelated;margin-right: 60vh;">
+                <p style="text-align: left;">
+                    i am a graphics designer, web developer, self hosting, and linux enthusiast
+                </p>
+
+                <p style="text-align: left;margin-bottom: -1vh;">
+                    i live in the outskirts of oslo, right next to the farmlands
+                </p>
+                <a href="https://en.wikipedia.org/wiki/OneShot" style="font-size: 1vh;margin-right: 60vh;position:static;">
+                    (that
+                            is possibly a
+                            oneshot refrence, by the way)</a>
+
+                <div>
+                    <img style="image-rendering: optimizeSpeed;" src="phfromhome(large)/cables.jpg" height="230vh">
+                    <img style="image-rendering: optimizeSpeed" src="phfromhome(large)/farmlands.jpg" height="230vh">
+                    <img style="image-rendering: optimizeSpeed;" src="phfromhome(large)/oldtownoslo.jpg" height="250vh">
+
+                </div>
+                <p>feel free to check the exif data :3</p>
+                <p style="text-align: left;margin-bottom: -1vh;">
+                    meowmeowmeowmeowemowemowmeowmeomememeowmeowmeowmeo more soon ughhhhr
+                </p>
+
+
+            </div>
+        </div>
+
+    </body>
+
+</html>

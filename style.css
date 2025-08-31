@@ -1,0 +1,38 @@
+:root {
+  --fade-start: -40%;   /* where the fade begins (solid black) */
+  --fade-end: 100%;    /* where the fade ends (full transp) */
+  --fade-color: rgb(0, 0, 0); /* what color it fades into */
+}
+
+body {background-color: rgb(0, 0, 0);}
+h1{color: white;}
+
+html, body {
+  overflow-x: clip;
+}
+
+/* scrlbr col */
+::-webkit-scrollbar {
+  width: 12px;              /* scr width */
+  height: 12px;             /* horiz */
+}
+
+::-webkit-scrollbar-track {
+  background: #ffffff;      /* track */
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #ff00007d;   /* scr thumb */
+  border-radius: 6px;
+  border: 2px solid #0a0a0a; /* space around thumb */
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: #ff6767;
+}
+
+/* For Firefox */
+* {
+  scrollbar-width:thin;       
+  scrollbar-color: #ff00007d #ffffff; /* thumb col | track col */
+}
