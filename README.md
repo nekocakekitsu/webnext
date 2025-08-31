@@ -1,2 +1,2 @@
 # webnext
-rewrite of nekocakekitsu.github.io
+rewrite of nekocakekitsu.github.io (wip)
